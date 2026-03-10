@@ -1,0 +1,10 @@
+express
+morgan
+body-parser
+errorhandler
+dotenv
+
+რა უნდა გავიაროთ:
+    mongoose
+
+    mongoDB-ის გავლის შემდეგ: bcrypt, multer, cloudinary, cookie-parser, cors, crypto, nodemailer, stripe, validator

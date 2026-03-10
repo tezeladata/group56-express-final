@@ -1,0 +1,5 @@
+node_modules
+database/products.json
+database/users.json
+.env
+./request - response logs/app.log

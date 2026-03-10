@@ -1,0 +1,13 @@
+GET /products 200 112 - 1.447 ms
+GET /products 200 112 - 1.197 ms
+GET /products 200 112 - 1.537 ms
+POST /products 200 25 - 1.030 ms
+GET /products 200 151 - 1.279 msPOST /products 400 39 - 1.262 ms
+POST /products 200 25 - 0.882 ms
+POST /products 500 20 - 0.735 ms
+GET /products/1 200 35 - 1.372 ms
+GET /products/11 500 19 - 0.608 ms
+GET /products/11 500 17 - 1.747 ms
+GET /products 200 189 - 1.232 ms
+POST /products 200 25 - 1.068 ms
+GET /products 200 230 - 1.245 ms
